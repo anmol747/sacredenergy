@@ -1,0 +1,3 @@
+# STAGING / temporary domain: do not index
+User-agent: *
+Disallow: /
